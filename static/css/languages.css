@@ -1,0 +1,327 @@
+/* =========================================================
+   GFC — LANGUAGES (Enhanced)
+   - Mantiene tu paleta (gold/ink) usando variables existentes
+   - Animaciones premium: reveal, stagger, hover glow
+   - Estilo consultoría (Catena-like): blanco, aire, bordes finos
+   ========================================================= */
+
+.page-languages {
+    background: var(--gfc-bg);
+}
+
+/* ---------- Animations ---------- */
+@keyframes gfcFadeUpSoft {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes gfcRevealClip {
+    from {
+        clip-path: inset(0 0 100% 0);
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        clip-path: inset(0 0 0 0);
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes gfcShimmer {
+    0% {
+        transform: translateX(-120%);
+    }
+
+    100% {
+        transform: translateX(120%);
+    }
+}
+
+@keyframes gfcPop {
+    from {
+        transform: scale(0.96);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* ---------- Header ---------- */
+.page-languages header {
+    background: #fff;
+    border: 1px solid rgba(232, 181, 50, 0.14);
+    border-radius: var(--gfc-radius-xl);
+    padding: clamp(22px, 3vw, 44px);
+    box-shadow: var(--gfc-shadow-sm);
+    position: relative;
+    overflow: hidden;
+    animation: gfcFadeUpSoft 650ms cubic-bezier(0.25, 1, 0.5, 1) both;
+}
+
+/* Fondo sutil más “premium” (sin cambiar paleta) */
+.page-languages header::before {
+    content: "";
+    position: absolute;
+    inset: -70%;
+    background:
+        radial-gradient(circle at 18% 10%, rgba(232, 181, 50, 0.12), transparent 44%),
+        radial-gradient(circle at 85% 0%, rgba(15, 23, 42, 0.06), transparent 46%);
+    pointer-events: none;
+}
+
+.page-languages header::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(232, 181, 50, 0.06), transparent 55%);
+    pointer-events: none;
+    opacity: .6;
+}
+
+/* Kicker mejorado */
+.page-languages .gfc-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: var(--gfc-radius-full);
+    background: linear-gradient(135deg, var(--gfc-gold-50), var(--gfc-gold-100));
+    border: 1px solid rgba(232, 181, 50, 0.24);
+    font-weight: 800;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    font-size: .80rem;
+    box-shadow: var(--gfc-shadow-xs);
+    position: relative;
+    overflow: hidden;
+    animation: gfcPop 520ms cubic-bezier(0.25, 1, 0.5, 1) both;
+}
+
+/* shimmer */
+.page-languages .gfc-kicker::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 48%;
+    left: -60%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.85), transparent);
+    opacity: .45;
+    transform: skewX(-20deg);
+    animation: gfcShimmer 1.8s ease-in-out 600ms 1 both;
+    pointer-events: none;
+}
+
+.page-languages .gfc-kicker i {
+    color: var(--gfc-gold-700);
+    font-size: 1rem;
+}
+
+/* ---------- Main card ---------- */
+.page-languages .gfc-card {
+    border-radius: var(--gfc-radius-xl);
+    border: 1px solid rgba(15, 23, 42, 0.10);
+    box-shadow: var(--gfc-shadow-md);
+    position: relative;
+    overflow: hidden;
+    background: #fff;
+    animation: gfcFadeUpSoft 700ms cubic-bezier(0.25, 1, 0.5, 1) 120ms both;
+}
+
+/* Top accent */
+.page-languages .gfc-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gfc-gold-300), var(--gfc-gold-500), var(--gfc-gold-300));
+    opacity: .9;
+}
+
+/* Fondo ligero dentro de la card */
+.page-languages .gfc-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 85% 15%, rgba(232, 181, 50, 0.08), transparent 48%);
+    opacity: .65;
+    pointer-events: none;
+}
+
+/* ---------- Titles inside card ---------- */
+.page-languages .gfc-card h2,
+.page-languages .gfc-card .h5 {
+    animation: gfcRevealClip 800ms cubic-bezier(0.25, 1, 0.5, 1) 180ms both;
+}
+
+.page-languages .gfc-card p,
+.page-languages .gfc-card .text-muted {
+    animation: gfcFadeUpSoft 720ms cubic-bezier(0.25, 1, 0.5, 1) 220ms both;
+}
+
+/* ---------- Switch buttons area ---------- */
+.page-languages .btn {
+    border-radius: var(--gfc-radius);
+    padding: 0.95rem 1.25rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    overflow: hidden;
+    transform: translateY(0);
+}
+
+/* Stagger automático para los 2 botones (si están en el mismo contenedor) */
+.page-languages .btn-outline-secondary {
+    animation: gfcFadeUpSoft 650ms cubic-bezier(0.25, 1, 0.5, 1) both;
+}
+
+.page-languages .btn-outline-secondary:nth-of-type(1) {
+    animation-delay: 260ms;
+}
+
+.page-languages .btn-outline-secondary:nth-of-type(2) {
+    animation-delay: 340ms;
+}
+
+.page-languages .btn-outline-secondary {
+    border-color: rgba(15, 23, 42, 0.18);
+    color: var(--gfc-ink-800);
+    background: #fff;
+    box-shadow: var(--gfc-shadow-xs);
+    transition:
+        transform var(--gfc-transition),
+        box-shadow var(--gfc-transition),
+        border-color var(--gfc-transition),
+        background var(--gfc-transition),
+        color var(--gfc-transition);
+}
+
+/* brillo sutil hover */
+.page-languages .btn-outline-secondary::after {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    background: linear-gradient(90deg, transparent, rgba(232, 181, 50, 0.12), transparent);
+    transform: translateX(-120%);
+    opacity: 0;
+    transition: opacity var(--gfc-transition);
+    pointer-events: none;
+}
+
+.page-languages .btn-outline-secondary:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--gfc-shadow-md);
+    border-color: rgba(232, 181, 50, 0.26);
+    background: linear-gradient(135deg, #fff, var(--gfc-gold-50));
+    color: var(--gfc-gold-800);
+}
+
+.page-languages .btn-outline-secondary:hover::after {
+    opacity: 1;
+    animation: gfcShimmer 1.2s ease-in-out both;
+}
+
+/* Estado activo */
+.page-languages .btn-outline-secondary.active {
+    border-color: rgba(232, 181, 50, 0.42);
+    box-shadow: var(--gfc-ring);
+    background: linear-gradient(135deg, #fff, var(--gfc-gold-50));
+    color: var(--gfc-gold-800);
+}
+
+/* ---------- Divider ---------- */
+.page-languages .gfc-divider {
+    background: linear-gradient(90deg, transparent, rgba(232, 181, 50, 0.24), transparent);
+    height: 1px;
+    margin: 26px 0;
+}
+
+/* ---------- “Idiom” block ---------- */
+.page-languages .form-select {
+    border-radius: var(--gfc-radius);
+    border-color: rgba(15, 23, 42, 0.14);
+    padding: 0.9rem 1rem;
+    background: #fff;
+    transition: transform var(--gfc-transition), box-shadow var(--gfc-transition), border-color var(--gfc-transition);
+}
+
+.page-languages .form-select:focus {
+    border-color: var(--gfc-gold-500);
+    box-shadow: var(--gfc-ring);
+    transform: translateY(-1px);
+}
+
+/* ---------- Flags (sin imágenes) ---------- */
+/* Badge */
+.page-languages .gfc-flag-badge {
+    width: 36px;
+    height: 36px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--gfc-gold-50), var(--gfc-gold-200));
+    border: 1px solid rgba(232, 181, 50, 0.28);
+    color: var(--gfc-gold-800);
+    box-shadow: var(--gfc-shadow-xs);
+    flex: 0 0 auto;
+    transition: transform var(--gfc-transition), box-shadow var(--gfc-transition);
+}
+
+.page-languages .btn-outline-secondary:hover .gfc-flag-badge {
+    transform: scale(1.06);
+    box-shadow: var(--gfc-shadow-sm);
+}
+
+.page-languages .gfc-flag-badge .bi {
+    font-size: 1rem;
+}
+
+/* Letras EN/DE */
+.page-languages .gfc-flag-code {
+    font-size: .72rem;
+    font-weight: 950;
+    letter-spacing: .10em;
+}
+
+/* Emoji flags (si las usas) */
+.page-languages .gfc-flag-emoji {
+    font-size: 1.15rem;
+    line-height: 1;
+    filter: saturate(1.10);
+    transition: transform var(--gfc-transition);
+}
+
+.page-languages .btn-outline-secondary:hover .gfc-flag-emoji {
+    transform: scale(1.06);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 576px) {
+    .page-languages .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
