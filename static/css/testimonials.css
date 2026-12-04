@@ -1,0 +1,187 @@
+/* =========================================================
+   GFC — TESTIMONIALS
+   - Consistente con main.css (gold/ink + cards + sombras)
+   - Look tipo consultoría: limpio, aireado, quotes elegantes
+   - Animaciones: reveal headings + stagger en cards
+   ========================================================= */
+
+.page-testimonials {
+  background: var(--gfc-bg);
+}
+
+/* ---------- Header (mismo patrón que services/contact) ---------- */
+.page-testimonials header {
+  background: #fff;
+  border: 1px solid rgba(232,181,50,0.14);
+  border-radius: var(--gfc-radius-xl);
+  padding: clamp(22px, 3vw, 40px);
+  box-shadow: var(--gfc-shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+.page-testimonials header::before {
+  content:"";
+  position: absolute;
+  inset: -60%;
+  background: radial-gradient(circle at 20% 10%, rgba(232,181,50,0.10), transparent 42%);
+  pointer-events: none;
+}
+
+/* Kicker */
+.page-testimonials .gfc-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: var(--gfc-radius-full);
+  background: linear-gradient(135deg, var(--gfc-gold-50), var(--gfc-gold-100));
+  border: 1px solid rgba(232,181,50,0.22);
+  font-weight: 750;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-size: .82rem;
+  box-shadow: var(--gfc-shadow-xs);
+}
+
+.page-testimonials .gfc-kicker i {
+  color: var(--gfc-gold-700);
+  font-size: 1rem;
+}
+
+
+
+/* ---------- Quotes / Cards ---------- */
+.page-testimonials .gfc-quote {
+  border-radius: var(--gfc-radius-xl);
+  border: 1px solid rgba(15,23,42,0.10);
+  box-shadow: var(--gfc-shadow-sm);
+  position: relative;
+  overflow: hidden;
+
+  /* espacio para la comilla */
+  padding-top: 3.25rem;
+}
+
+/* Línea superior dorada (coherente con gfc-card::before) */
+.page-testimonials .gfc-quote::before {
+  content:"";
+  position:absolute;
+  top:0; left:0; right:0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gfc-gold-300), var(--gfc-gold-500), var(--gfc-gold-300));
+  opacity: .85;
+}
+
+/* Fondo sutil tipo consultoría */
+.page-testimonials .gfc-quote::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background: radial-gradient(circle at 85% 10%, rgba(232,181,50,0.08), transparent 45%);
+  opacity: 0;
+  transition: opacity var(--gfc-transition);
+  pointer-events:none;
+}
+
+.page-testimonials .gfc-quote:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--gfc-shadow-lg);
+  border-color: rgba(232,181,50,0.22);
+}
+
+.page-testimonials .gfc-quote:hover::after {
+  opacity: 1;
+}
+
+/* Comilla grande */
+.page-testimonials .gfc-quote-mark {
+  position: absolute;
+  top: 16px;
+  left: 18px;
+  font-size: 3.1rem;
+  line-height: 1;
+  font-family: var(--gfc-font-serif);
+  color: rgba(232,181,50,0.32);
+  user-select: none;
+}
+
+/* Texto quote */
+.page-testimonials .gfc-quote p {
+  color: var(--gfc-ink-600) !important;
+  font-size: 1.02rem;
+  line-height: 1.75;
+  margin-bottom: 14px;
+}
+
+/* Autor */
+.page-testimonials .gfc-quote .fw-semibold {
+  font-weight: 800 !important;
+  color: var(--gfc-ink-900);
+}
+
+/* Meta */
+.page-testimonials .gfc-quote .text-muted.small {
+  color: var(--gfc-ink-600) !important;
+}
+
+/* ---------- Stagger animation en cards (sin JS) ---------- */
+/* Aplica animación a cada card cuando carga */
+.page-testimonials .row.g-3 > [class*="col-"] .gfc-quote {
+  animation: gfcQuoteIn 700ms cubic-bezier(0.25, 1, 0.5, 1) both;
+  opacity: 0;
+}
+
+.page-testimonials .row.g-3 > :nth-child(1) .gfc-quote { animation-delay: 120ms; }
+.page-testimonials .row.g-3 > :nth-child(2) .gfc-quote { animation-delay: 220ms; }
+.page-testimonials .row.g-3 > :nth-child(3) .gfc-quote { animation-delay: 320ms; }
+
+@keyframes gfcQuoteIn {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-testimonials .row.g-3 > [class*="col-"] .gfc-quote {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+/* ---------- CTA final ---------- */
+.page-testimonials section.mt-4 .gfc-card {
+  border-radius: var(--gfc-radius-xl);
+  border: 1px solid rgba(232,181,50,0.14);
+  box-shadow: var(--gfc-shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+.page-testimonials section.mt-4 .gfc-card::before {
+  content:"";
+  position:absolute;
+  inset:-50%;
+  background: radial-gradient(circle at 20% 10%, rgba(232,181,50,0.10), transparent 42%);
+  pointer-events:none;
+}
+
+.page-testimonials section.mt-4 .btn.btn-primary {
+  padding: 0.95rem 1.6rem;
+  box-shadow: var(--gfc-shadow-sm);
+}
+
+.page-testimonials section.mt-4 .btn.btn-primary:hover {
+  box-shadow: var(--gfc-shadow-md), var(--gfc-shadow-gold);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .page-testimonials header { padding: 18px; }
+}
+
+@media (max-width: 576px) {
+  .page-testimonials section.mt-4 .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

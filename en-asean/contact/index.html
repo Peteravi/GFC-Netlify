@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Contact — Global Finance Consulting GmbH</title>
+<meta content="Strategic insights and local expertise for informed decisions in complex foreign markets." name="description"/>
+<meta content="#C9A227" name="theme-color"/>
+<!-- Bootstrap 5 -->
+<link href="../../static/vendor/bootstrap.min.css" rel="stylesheet"/>
+<!-- Bootstrap Icons -->
+<link href="../../static/vendor/bootstrap-icons.css" rel="stylesheet"/>
+<!-- CSS propio -->
+<link href="../../static/css/main.css" rel="stylesheet"/>
+<link href="../../static/css/home.css" rel="stylesheet"/>
+<link href="../../static/css/about.css" rel="stylesheet"/>
+<link href="../../static/css/services.css" rel="stylesheet"/>
+<link href="../../static/css/contact.css" rel="stylesheet"/>
+<link href="../../static/css/testimonials.css" rel="stylesheet"/>
+<link href="../../static/css/languages.css" rel="stylesheet"/>
+<link href="../../static/css/netlify.css" rel="stylesheet"/></head>
+<body class="page-contact">
+<nav class="navbar navbar-expand-lg gfc-navbar">
+<div class="container">
+<a aria-label="Global Finance Consulting GmbH" class="navbar-brand gfc-brand" href="../index.html">
+<span aria-hidden="true" class="gfc-brand-mark">
+<i class="bi bi-globe2"></i>
+</span>
+<span class="gfc-brand-stack">
+<span class="gfc-brand-text">GFC</span>
+<span class="gfc-brand-slogan">Connecting foreign markets</span>
+</span>
+</a>
+<button aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler gfc-nav-toggle" data-bs-target="#nav" data-bs-toggle="collapse" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav ms-auto align-items-lg-center gfc-nav-links">
+<li class="nav-item">
+<!-- Home renombrado conceptualmente a About (como el PDF) -->
+<a class="nav-link" href="../index.html">
+<i class="bi bi-buildings me-1"></i>About                    </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="../services/index.html">
+<i class="bi bi-briefcase me-1"></i>Services                    </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="../testimonials/index.html">
+<i class="bi bi-chat-quote me-1"></i>Testimonials                    </a>
+</li>
+<li class="nav-item">
+<a class="nav-link active" href="index.html">
+<i class="bi bi-envelope me-1"></i>Contact                    </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="../languages/index.html">
+<i class="bi bi-translate me-1"></i>Languages                    </a>
+</li>
+</ul>
+<!-- Language / idioms dropdown (ASEAN / BRICS explícitos) -->
+<div class="ms-lg-3 mt-3 mt-lg-0">
+<div class="dropdown">
+<button aria-expanded="false" aria-label="Language" class="btn btn-sm btn-outline-secondary dropdown-toggle" data-bs-toggle="dropdown" type="button">
+<i class="bi bi-translate me-1"></i>EN (ASEAN)                    </button>
+<ul class="dropdown-menu dropdown-menu-end">
+<li>
+<a class="dropdown-item" href="../../de/contact/index.html">
+                                🇩🇪 Deutsch
+                            </a>
+</li>
+<li>
+<a class="dropdown-item" href="../../en/contact/index.html">
+                                🇬🇧 English (Global)
+                            </a>
+</li>
+<li><hr class="dropdown-divider"/></li>
+<li class="dropdown-header">
+                            Idioms                        </li>
+<li>
+<a class="dropdown-item active" href="index.html">
+                                🌏 English (ASEAN)
+                            </a>
+</li>
+<li>
+<a class="dropdown-item" href="../../en-brics/contact/index.html">
+                                🌐 English (BRICS)
+                            </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</nav>
+<main class="container py-5 content-wrapper">
+<style>
+    /* ===== Contact page enhancements (scoped) ===== */
+    .gfc-contact-hero {
+        border-radius: 18px;
+        background: linear-gradient(180deg, rgba(13,110,253,.08), rgba(255,255,255,0));
+        border: 1px solid rgba(0,0,0,.06);
+        padding: 18px;
+    }
+
+    .gfc-contact-hero .gfc-kicker {
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        font-weight: 700;
+        font-size: .82rem;
+    }
+
+    .gfc-form-card {
+        border-radius: 18px;
+        border: 1px solid rgba(0,0,0,.06);
+        background: #fff;
+        padding: 18px;
+    }
+
+    .gfc-form-card .form-label {
+        font-weight: 700;
+        font-size: .92rem;
+    }
+
+    .gfc-form-card .form-control {
+        border-radius: 12px;
+        padding: 10px 12px;
+        border: 1px solid rgba(0,0,0,.10);
+    }
+
+    .gfc-form-card .form-control:focus {
+        box-shadow: 0 0 0 .2rem rgba(13,110,253,.15);
+        border-color: rgba(13,110,253,.35);
+    }
+
+    .gfc-required {
+        color: #dc3545;
+        font-weight: 800;
+        margin-left: 4px;
+    }
+
+    .gfc-help {
+        color: rgba(0,0,0,.58);
+        font-size: .86rem;
+        margin-top: 6px;
+    }
+
+    .gfc-btn-primary {
+        border-radius: 12px;
+        padding: 10px 14px;
+        font-weight: 800;
+    }
+
+    .gfc-contact-panel {
+        border-radius: 18px;
+        border: 1px solid rgba(0,0,0,.06);
+        background: #fff;
+        padding: 18px;
+        height: 100%;
+    }
+
+    .gfc-contact-grid {
+        display: grid;
+        gap: 12px;
+    }
+
+    .gfc-tile {
+        border-radius: 16px;
+        border: 1px solid rgba(0,0,0,.06);
+        padding: 14px;
+        background: #fff;
+    }
+
+    .gfc-brand-tile {
+        background: linear-gradient(180deg, rgba(13,110,253,.08), rgba(255,255,255,0));
+    }
+
+    .gfc-brand-mark {
+        width: 44px;
+        height: 44px;
+        border-radius: 14px;
+        display: grid;
+        place-items: center;
+        background: rgba(13,110,253,.12);
+        color: #0d6efd;
+        margin-bottom: 10px;
+        font-size: 1.2rem;
+    }
+
+    .gfc-tile-title {
+        font-weight: 800;
+    }
+
+    .gfc-tile-sub {
+        color: rgba(0,0,0,.62);
+        font-size: .92rem;
+    }
+
+    .gfc-row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 0;
+        border-top: 1px solid rgba(0,0,0,.06);
+    }
+
+    .gfc-row:first-child {
+        border-top: 0;
+        padding-top: 0;
+    }
+
+    .gfc-row i {
+        width: 18px;
+        text-align: center;
+        color: rgba(0,0,0,.55);
+        flex: 0 0 auto;
+    }
+
+    .gfc-link {
+        color: inherit;
+        text-decoration: none;
+        border-bottom: 1px dashed rgba(13,110,253,.35);
+    }
+
+    .gfc-link:hover {
+        color: #0d6efd;
+        border-bottom-color: rgba(13,110,253,.75);
+    }
+
+    .gfc-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 10px;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: .82rem;
+        background: rgba(25,135,84,.10);
+        color: #198754;
+        margin-bottom: 10px;
+    }
+
+    .gfc-divider {
+        height: 1px;
+        background: rgba(0,0,0,.06);
+        margin: 14px 0;
+    }
+
+    .gfc-note {
+        font-size: .9rem;
+        color: rgba(0,0,0,.58);
+    }
+</style>
+<header class="mb-4">
+<div class="gfc-contact-hero">
+<div class="gfc-kicker mb-2">
+<i class="bi bi-envelope-paper me-2"></i>Get in touch        </div>
+<h1 class="mb-2 gfc-reveal gfc-reveal-line">Contact</h1>
+<p class="text-muted mb-0 gfc-reveal">
+            Tell us what you are working on. We will respond shortly (by appointment).        </p>
+</div>
+</header>
+<div class="row g-4 align-items-start">
+<!-- FORM (PDF-aligned: required name/email/phone/company + message, subject optional, no dropdowns) -->
+<div class="col-lg-7">
+<form action="#" class="gfc-form-card" id="contactForm" method="post">
+<div class="row g-3">
+<div class="col-md-6">
+<label class="form-label" for="contact-name">
+<i class="bi bi-person me-2"></i>Name                        <span aria-hidden="true" class="gfc-required">*</span>
+</label>
+<input autocomplete="name" class="form-control" id="contact-name" name="name" required=""/>
+</div>
+<div class="col-md-6">
+<label class="form-label" for="contact-email">
+<i class="bi bi-at me-2"></i>Email                        <span aria-hidden="true" class="gfc-required">*</span>
+</label>
+<input autocomplete="email" class="form-control" id="contact-email" name="email" required="" type="email"/>
+</div>
+<div class="col-md-6">
+<label class="form-label" for="contact-phone">
+<i class="bi bi-telephone me-2"></i>Phone                        <span aria-hidden="true" class="gfc-required">*</span>
+</label>
+<input autocomplete="tel" class="form-control" id="contact-phone" inputmode="tel" name="phone" placeholder="+43 ..." required=""/>
+<div class="gfc-help">
+                        Include country code (e.g., +43).                    </div>
+</div>
+<div class="col-md-6">
+<label class="form-label" for="contact-company">
+<i class="bi bi-buildings me-2"></i>Company                        <span aria-hidden="true" class="gfc-required">*</span>
+</label>
+<input autocomplete="organization" class="form-control" id="contact-company" name="company" required=""/>
+<div class="gfc-help">
+                        We may verify the company to reduce spam.                    </div>
+</div>
+<div class="col-12">
+<label class="form-label" for="contact-subject">
+<i class="bi bi-tag me-2"></i>Subject                        <span class="text-muted fw-normal">(optional)</span>
+</label>
+<input class="form-control" id="contact-subject" name="subject" placeholder="You can leave this blank"/>
+</div>
+<div class="col-12">
+<label class="form-label" for="contact-message">
+<i class="bi bi-chat-left-text me-2"></i>Message                        <span aria-hidden="true" class="gfc-required">*</span>
+</label>
+<textarea class="form-control" id="contact-message" name="message" placeholder="Briefly describe what you need help with and your timeline." required="" rows="6"></textarea>
+</div>
+<div class="col-12 d-flex flex-wrap gap-2 align-items-center">
+<button class="btn btn-primary gfc-btn-primary" type="submit">
+<i class="bi bi-send me-2"></i>Send                    </button>
+<span aria-live="polite" class="text-muted small" id="contactStatus" role="status"></span>
+</div>
+<div class="col-12">
+<div class="gfc-note">
+                        Fields marked with * are required.                    </div>
+</div>
+</div>
+<p class="small text-muted mt-3 mb-0">Preview: this form does not send messages.</p></form>
+</div>
+<!-- RIGHT PANEL (PDF-aligned: 3 "columns" stacked: Brand/Slogan + Company full name + corporate email/phone + Business address; no personal WhatsApp emphasis) -->
+<div class="col-lg-5">
+<aside aria-label="Contact information" class="gfc-contact-panel">
+<div class="gfc-contact-grid">
+<!-- Column 1: Logo + Slogan -->
+<div class="gfc-tile gfc-brand-tile">
+<div aria-hidden="true" class="gfc-brand-mark">
+<i class="bi bi-globe2"></i>
+</div>
+<div class="gfc-tile-title">GFC</div>
+<div class="gfc-tile-sub">Connecting foreign markets</div>
+</div>
+<!-- Column 2: Company (corporate contact first) -->
+<div class="gfc-tile">
+<div class="gfc-tile-title">Global Finance Consulting GmbH</div>
+<div class="mt-2">
+<div class="gfc-row">
+<i class="bi bi-envelope"></i>
+<span>info@gfc-at.com</span>
+</div>
+<!-- Corporate phone shown (same number, but presented as company line per PDF guidance). -->
+<div class="gfc-row">
+<i class="bi bi-telephone"></i>
+<a class="gfc-link" href="tel:+436645444144">+43 664 5444144</a>
+</div>
+</div>
+</div>
+<!-- Representative (kept, but not dominating; name/number unchanged) -->
+<div class="gfc-tile">
+<div class="gfc-badge">
+<i class="bi bi-person-badge"></i>
+<span>Representative</span>
+</div>
+<div class="gfc-tile-title">Viktor Weyand</div>
+<div class="mt-2">
+<div class="gfc-row">
+<i class="bi bi-telephone"></i>
+<a class="gfc-link" href="tel:+436645444144">+43 664 5444144</a>
+</div>
+</div>
+</div>
+<!-- Column 3: Business address (unchanged) -->
+<div class="gfc-tile">
+<div class="gfc-tile-title">Business address</div>
+<div class="gfc-tile-sub mt-2">
+                        Christoph-Zanon-Straße 1E, 9900 Lienz, Austria                    </div>
+</div>
+</div>
+<div class="gfc-divider"></div>
+<div class="gfc-note">
+<i aria-hidden="true" class="bi bi-shield-check me-2"></i>
+                To reduce spam, we may verify business inquiries.            </div>
+</aside>
+</div>
+</div>
+</main>
+<footer class="border-top py-4 text-center text-muted bg-white">
+<div class="container">
+<div class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-2">
+<span class="d-inline-flex align-items-center gap-2">
+<i class="bi bi-shield-check"></i>
+                © 2026 Global Finance Consulting GmbH — Austria.
+            </span>
+<span class="d-none d-md-inline">•</span>
+<span>All rights reserved.</span>
+</div>
+</div>
+</footer>
+<!-- Bootstrap JS -->
+<script src="../../static/vendor/bootstrap.bundle.min.js"></script>
+<!-- JS propio -->
+<script src="../../static/js/main.js"></script>
+</body>
+</html>

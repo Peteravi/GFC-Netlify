@@ -1,0 +1,260 @@
+/* =========================================================
+   GFC — CONTACT (Upgraded Panel + Representative)
+   - Coherente con main.css (paleta gold/ink, cards, sombras)
+   - Panel derecho con grid premium (mejor que 3 columnas simples)
+   - Tile “Representative” destacado
+   ========================================================= */
+
+.page-contact {
+    background: var(--gfc-bg);
+}
+
+/* ---------- Header ---------- */
+.page-contact header {
+    background: #fff;
+    border: 1px solid rgba(232, 181, 50, 0.14);
+    border-radius: var(--gfc-radius-xl);
+    padding: clamp(22px, 3vw, 40px);
+    box-shadow: var(--gfc-shadow-sm);
+    position: relative;
+    overflow: hidden;
+}
+
+.page-contact header::before {
+    content: "";
+    position: absolute;
+    inset: -60%;
+    background: radial-gradient(circle at 20% 10%, rgba(232, 181, 50, 0.10), transparent 42%);
+    pointer-events: none;
+}
+
+.page-contact .gfc-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border-radius: var(--gfc-radius-full);
+    background: linear-gradient(135deg, var(--gfc-gold-50), var(--gfc-gold-100));
+    border: 1px solid rgba(232, 181, 50, 0.22);
+    font-weight: 750;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    font-size: .82rem;
+    box-shadow: var(--gfc-shadow-xs);
+}
+
+.page-contact .gfc-kicker i {
+    color: var(--gfc-gold-700);
+}
+
+/* ---------- Form card ---------- */
+.page-contact form.gfc-card {
+    border-radius: var(--gfc-radius-xl);
+    border: 1px solid rgba(15, 23, 42, 0.10);
+    box-shadow: var(--gfc-shadow-md);
+}
+
+.page-contact .form-label {
+    font-weight: 750;
+    color: var(--gfc-ink-900);
+}
+
+.page-contact .form-label i {
+    color: var(--gfc-gold-700);
+}
+
+.page-contact .form-control,
+.page-contact .form-select,
+.page-contact textarea.form-control {
+    border-radius: var(--gfc-radius);
+    border-color: rgba(15, 23, 42, 0.14);
+    background: #fff;
+    padding: 0.9rem 1rem;
+    transition: border-color var(--gfc-transition), box-shadow var(--gfc-transition), transform var(--gfc-transition);
+}
+
+.page-contact .form-control:focus,
+.page-contact .form-select:focus,
+.page-contact textarea.form-control:focus {
+    border-color: var(--gfc-gold-500);
+    box-shadow: var(--gfc-ring);
+    transform: translateY(-1px);
+}
+
+.page-contact textarea.form-control {
+    min-height: 160px;
+    resize: vertical;
+}
+
+#contactStatus {
+    font-size: .9rem;
+    color: var(--gfc-ink-600);
+}
+
+/* ---------- Right panel (new) ---------- */
+.page-contact .gfc-contact-panel {
+    border-radius: var(--gfc-radius-xl);
+    border: 1px solid rgba(232, 181, 50, 0.14);
+    box-shadow: var(--gfc-shadow-sm);
+    position: relative;
+    overflow: hidden;
+}
+
+.page-contact .gfc-contact-panel::before {
+    content: "";
+    position: absolute;
+    inset: -40%;
+    background: radial-gradient(circle at 80% 0%, rgba(232, 181, 50, 0.08), transparent 40%);
+    pointer-events: none;
+}
+
+/* Grid premium */
+.page-contact .gfc-contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+/* Tiles */
+.page-contact .gfc-contact-tile {
+    position: relative;
+    background: #fff;
+    border: 1px solid rgba(15, 23, 42, 0.10);
+    border-radius: var(--gfc-radius-lg);
+    padding: 16px;
+    transition: transform var(--gfc-transition), box-shadow var(--gfc-transition), border-color var(--gfc-transition);
+}
+
+.page-contact .gfc-contact-tile:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--gfc-shadow-sm);
+    border-color: rgba(232, 181, 50, 0.22);
+}
+
+/* Brand logo square */
+.page-contact .gfc-contact-logo {
+    width: 54px;
+    height: 54px;
+    border-radius: var(--gfc-radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--gfc-gold-50), var(--gfc-gold-200));
+    border: 1px solid rgba(232, 181, 50, 0.20);
+    color: var(--gfc-gold-700);
+    margin-bottom: 10px;
+}
+
+.page-contact .gfc-contact-logo .bi {
+    font-size: 1.25rem;
+}
+
+.page-contact .gfc-contact-title {
+    font-weight: 850;
+    color: var(--gfc-ink-900);
+    margin-bottom: 6px;
+}
+
+.page-contact .gfc-contact-sub {
+    color: var(--gfc-ink-600);
+    font-size: .95rem;
+    line-height: 1.55;
+}
+
+/* list rows */
+.page-contact .gfc-contact-list {
+    display: grid;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.page-contact .gfc-contact-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: var(--gfc-ink-700);
+    font-size: .96rem;
+}
+
+.page-contact .gfc-contact-row i {
+    color: var(--gfc-gold-700);
+    margin-top: 2px;
+}
+
+/* link inside tile */
+.page-contact .gfc-contact-link {
+    color: var(--gfc-ink-800);
+    font-weight: 750;
+    text-decoration: none;
+}
+
+.page-contact .gfc-contact-link:hover {
+    color: var(--gfc-gold-800);
+    text-decoration: underline;
+}
+
+/* Representative highlight */
+.page-contact .gfc-contact-tile--rep {
+    grid-column: 1 / -1;
+    /* ocupa todo el ancho */
+    border-color: rgba(232, 181, 50, 0.22);
+    background: linear-gradient(135deg, #fff, var(--gfc-gold-50));
+}
+
+.page-contact .gfc-contact-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: var(--gfc-radius-full);
+    background: rgba(232, 181, 50, 0.10);
+    border: 1px solid rgba(232, 181, 50, 0.22);
+    color: var(--gfc-ink-800);
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.page-contact .gfc-contact-badge i {
+    color: var(--gfc-gold-700);
+}
+
+/* Divider + note */
+.page-contact .gfc-divider {
+    background: linear-gradient(90deg, transparent, rgba(232, 181, 50, 0.22), transparent);
+    margin: var(--gfc-space-8) 0;
+}
+
+.page-contact .gfc-contact-note {
+    color: var(--gfc-ink-600) !important;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 992px) {
+    .page-contact .gfc-contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-contact .gfc-contact-tile--rep {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-contact header {
+        padding: 18px;
+    }
+
+    .page-contact .btn-primary {
+        width: 100%;
+        justify-content: center;
+    }
+
+    #contactStatus {
+        width: 100%;
+        display: block;
+        margin-top: 8px;
+    }
+}

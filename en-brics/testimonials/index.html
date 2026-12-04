@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Testimonials — Global Finance Consulting GmbH</title>
+<meta content="Strategic insights and local expertise for informed decisions in complex foreign markets." name="description"/>
+<meta content="#C9A227" name="theme-color"/>
+<!-- Bootstrap 5 -->
+<link href="../../static/vendor/bootstrap.min.css" rel="stylesheet"/>
+<!-- Bootstrap Icons -->
+<link href="../../static/vendor/bootstrap-icons.css" rel="stylesheet"/>
+<!-- CSS propio -->
+<link href="../../static/css/main.css" rel="stylesheet"/>
+<link href="../../static/css/home.css" rel="stylesheet"/>
+<link href="../../static/css/about.css" rel="stylesheet"/>
+<link href="../../static/css/services.css" rel="stylesheet"/>
+<link href="../../static/css/contact.css" rel="stylesheet"/>
+<link href="../../static/css/testimonials.css" rel="stylesheet"/>
+<link href="../../static/css/languages.css" rel="stylesheet"/>
+<link href="../../static/css/netlify.css" rel="stylesheet"/></head>
+<body class="page-testimonials">
+<nav class="navbar navbar-expand-lg gfc-navbar">
+<div class="container">
+<a aria-label="Global Finance Consulting GmbH" class="navbar-brand gfc-brand" href="../index.html">
+<span aria-hidden="true" class="gfc-brand-mark">
+<i class="bi bi-globe2"></i>
+</span>
+<span class="gfc-brand-stack">
+<span class="gfc-brand-text">GFC</span>
+<span class="gfc-brand-slogan">Connecting foreign markets</span>
+</span>
+</a>
+<button aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler gfc-nav-toggle" data-bs-target="#nav" data-bs-toggle="collapse" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav ms-auto align-items-lg-center gfc-nav-links">
+<li class="nav-item">
+<!-- Home renombrado conceptualmente a About (como el PDF) -->
+<a class="nav-link" href="../index.html">
+<i class="bi bi-buildings me-1"></i>About                    </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="../services/index.html">
+<i class="bi bi-briefcase me-1"></i>Services                    </a>
+</li>
+<li class="nav-item">
+<a class="nav-link active" href="index.html">
+<i class="bi bi-chat-quote me-1"></i>Testimonials                    </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="../contact/index.html">
+<i class="bi bi-envelope me-1"></i>Contact                    </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="../languages/index.html">
+<i class="bi bi-translate me-1"></i>Languages                    </a>
+</li>
+</ul>
+<!-- Language / idioms dropdown (ASEAN / BRICS explícitos) -->
+<div class="ms-lg-3 mt-3 mt-lg-0">
+<div class="dropdown">
+<button aria-expanded="false" aria-label="Language" class="btn btn-sm btn-outline-secondary dropdown-toggle" data-bs-toggle="dropdown" type="button">
+<i class="bi bi-translate me-1"></i>EN (BRICS)                    </button>
+<ul class="dropdown-menu dropdown-menu-end">
+<li>
+<a class="dropdown-item" href="../../de/testimonials/index.html">
+                                🇩🇪 Deutsch
+                            </a>
+</li>
+<li>
+<a class="dropdown-item" href="../../en/testimonials/index.html">
+                                🇬🇧 English (Global)
+                            </a>
+</li>
+<li><hr class="dropdown-divider"/></li>
+<li class="dropdown-header">
+                            Idioms                        </li>
+<li>
+<a class="dropdown-item" href="../../en-asean/testimonials/index.html">
+                                🌏 English (ASEAN)
+                            </a>
+</li>
+<li>
+<a class="dropdown-item active" href="index.html">
+                                🌐 English (BRICS)
+                            </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</nav>
+<main class="container py-5 content-wrapper">
+<p class="alert alert-light border mt-3" role="note">Illustrative examples only — not verified client testimonials or performance metrics.</p><style>
+    /* ===== Testimonials page enhancements (scoped) ===== */
+    .gfc-testimonials-hero {
+        border-radius: 18px;
+        background: linear-gradient(180deg, rgba(13,110,253,.08), rgba(255,255,255,0));
+        border: 1px solid rgba(0,0,0,.06);
+        padding: 18px;
+    }
+
+    .gfc-testimonials-hero .gfc-kicker {
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        font-weight: 700;
+        font-size: .82rem;
+    }
+
+    .gfc-metric {
+        border-radius: 16px;
+        border: 1px solid rgba(0,0,0,.06);
+        background: #fff;
+        padding: 14px 14px;
+        height: 100%;
+        transition: transform .15s ease, box-shadow .15s ease;
+    }
+
+    .gfc-metric:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 22px rgba(0,0,0,.06);
+    }
+
+    .gfc-metric .gfc-metric-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        display: grid;
+        place-items: center;
+        background: rgba(13,110,253,.10);
+        color: #0d6efd;
+        flex: 0 0 auto;
+    }
+
+    .gfc-metric .gfc-metric-value {
+        font-weight: 800;
+        font-size: 1.2rem;
+        line-height: 1.1;
+    }
+
+    .gfc-metric .gfc-metric-label {
+        font-size: .9rem;
+        color: rgba(0,0,0,.62);
+    }
+
+    .gfc-quote-card {
+        position: relative;
+        border-radius: 18px;
+        border: 1px solid rgba(0,0,0,.06);
+        background: #fff;
+        padding: 18px;
+        height: 100%;
+        overflow: hidden;
+        transition: transform .15s ease, box-shadow .15s ease;
+    }
+
+    .gfc-quote-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 26px rgba(0,0,0,.06);
+    }
+
+    .gfc-quote-card::before {
+        content: "“";
+        position: absolute;
+        top: -18px;
+        left: 14px;
+        font-size: 92px;
+        color: rgba(13,110,253,.12);
+        font-family: Georgia, "Times New Roman", serif;
+        line-height: 1;
+        pointer-events: none;
+    }
+
+    .gfc-quote-text {
+        font-size: 1rem;
+        color: rgba(0,0,0,.72);
+        margin: 0 0 14px 0;
+    }
+
+    .gfc-quote-meta {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        border-top: 1px solid rgba(0,0,0,.06);
+        padding-top: 12px;
+        margin-top: 12px;
+    }
+
+    .gfc-quote-author {
+        font-weight: 700;
+        line-height: 1.2;
+    }
+
+    .gfc-quote-role {
+        font-size: .9rem;
+        color: rgba(0,0,0,.60);
+    }
+
+    .gfc-quote-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 10px;
+        border-radius: 999px;
+        font-size: .82rem;
+        font-weight: 600;
+        background: rgba(13,110,253,.10);
+        color: #0d6efd;
+        white-space: nowrap;
+        flex: 0 0 auto;
+    }
+
+    .gfc-quote-badge i {
+        font-size: .95rem;
+    }
+
+    .gfc-cta-slab {
+        border-radius: 18px;
+        border: 1px solid rgba(0,0,0,.06);
+        background: linear-gradient(180deg, rgba(25,135,84,.08), rgba(255,255,255,0));
+        padding: 18px;
+    }
+
+    .gfc-cta-slab .btn {
+        border-radius: 12px;
+        padding: 10px 14px;
+        font-weight: 700;
+    }
+</style>
+<header class="mb-4">
+<div class="gfc-testimonials-hero">
+<div class="gfc-kicker mb-2">
+<i class="bi bi-chat-quote me-2"></i>Client feedback        </div>
+<h1 class="mb-2">Testimonials</h1>
+<p class="text-muted mb-0">
+            Selected feedback and outcomes from advisory engagements.        </p>
+</div>
+</header>
+<section class="mb-4">
+<div class="row g-3">
+<div class="col-md-4">
+<div class="gfc-metric d-flex gap-3 align-items-start">
+<div aria-hidden="true" class="gfc-metric-icon">
+<i class="bi bi-globe2"></i>
+</div>
+<div>
+<div class="gfc-metric-value">
+                            15+                        </div>
+<div class="gfc-metric-label">
+                            Markets assessed                        </div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="gfc-metric d-flex gap-3 align-items-start">
+<div aria-hidden="true" class="gfc-metric-icon">
+<i class="bi bi-shield-check"></i>
+</div>
+<div>
+<div class="gfc-metric-value">
+                            100%                        </div>
+<div class="gfc-metric-label">
+                            Compliance-first approach                        </div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="gfc-metric d-flex gap-3 align-items-start">
+<div aria-hidden="true" class="gfc-metric-icon">
+<i class="bi bi-diagram-3"></i>
+</div>
+<div>
+<div class="gfc-metric-value">
+                            4–8 wks                        </div>
+<div class="gfc-metric-label">
+                            Typical initial engagement                        </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section aria-label="Testimonials list">
+<div class="row g-3">
+<div class="col-lg-4">
+<article class="gfc-quote-card">
+<p class="gfc-quote-text">
+                        GFC helped us map regulatory requirements and identify the right local partners. Their structured approach reduced risk and accelerated our market-entry plan.                    </p>
+<div class="gfc-quote-meta">
+<div>
+<div class="gfc-quote-author">
+                                Head of Strategy                            </div>
+<div class="gfc-quote-role">
+                                Industrial manufacturing — Europe                            </div>
+</div>
+<span class="gfc-quote-badge">
+<i aria-hidden="true" class="bi bi-stars"></i>
+                            Market entry &amp; due diligence                        </span>
+</div>
+</article>
+</div>
+<div class="col-lg-4">
+<article class="gfc-quote-card">
+<p class="gfc-quote-text">
+                        The compliance roadmap was clear, practical, and tailored to our operations. We gained confidence to move forward without overbuilding controls.                    </p>
+<div class="gfc-quote-meta">
+<div>
+<div class="gfc-quote-author">
+                                Compliance Lead                            </div>
+<div class="gfc-quote-role">
+                                Technology services — Cross-border                            </div>
+</div>
+<span class="gfc-quote-badge">
+<i aria-hidden="true" class="bi bi-stars"></i>
+                            Regulatory &amp; compliance                        </span>
+</div>
+</article>
+</div>
+<div class="col-lg-4">
+<article class="gfc-quote-card">
+<p class="gfc-quote-text">
+                        Their supply-chain assessment highlighted exposure we hadn’t quantified. The mitigation options were realistic and easy to communicate internally.                    </p>
+<div class="gfc-quote-meta">
+<div>
+<div class="gfc-quote-author">
+                                Operations Director                            </div>
+<div class="gfc-quote-role">
+                                Consumer goods — Global sourcing                            </div>
+</div>
+<span class="gfc-quote-badge">
+<i aria-hidden="true" class="bi bi-stars"></i>
+                            Supply chain &amp; geopolitics                        </span>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="mt-4">
+<div class="gfc-cta-slab">
+<div class="d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-3">
+<div>
+<h2 class="h5 mb-1">Want to discuss a project?</h2>
+<p class="text-muted mb-0">
+                    Tell us what you are working on. We will respond shortly (by appointment).                </p>
+</div>
+<a class="btn btn-primary" href="../contact/index.html">
+<i class="bi bi-envelope me-2"></i>Contact            </a>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-top py-4 text-center text-muted bg-white">
+<div class="container">
+<div class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-2">
+<span class="d-inline-flex align-items-center gap-2">
+<i class="bi bi-shield-check"></i>
+                © 2026 Global Finance Consulting GmbH — Austria.
+            </span>
+<span class="d-none d-md-inline">•</span>
+<span>All rights reserved.</span>
+</div>
+</div>
+</footer>
+<!-- Bootstrap JS -->
+<script src="../../static/vendor/bootstrap.bundle.min.js"></script>
+<!-- JS propio -->
+<script src="../../static/js/main.js"></script>
+</body>
+</html>
