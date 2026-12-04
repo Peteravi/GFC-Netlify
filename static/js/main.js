@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const form=document.querySelector('#contactForm');if(!form)return;form.addEventListener('submit',event=>{event.preventDefault();const status=document.querySelector('#contactStatus');status.textContent=document.documentElement.lang==='de'?'Vorschau: Keine Nachricht versendet.':'Preview only: no message was sent.';});});

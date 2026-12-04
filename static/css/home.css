@@ -1,0 +1,195 @@
+/* =========================================================
+   GFC — HOME (About Us)
+   Integración Catena:
+   - espaciado con aire
+   - reveal headings
+   - carousel más premium (overlay + control/bullets ya están en main.css)
+   ========================================================= */
+
+.page-home {
+    background: var(--gfc-bg);
+}
+
+/* ---------- Hero ---------- */
+.page-home .gfc-page-hero {
+    background: #fff;
+    border: 1px solid rgba(232, 181, 50, 0.14);
+    border-radius: var(--gfc-radius-xl);
+    padding: clamp(28px, 4vw, 52px);
+    box-shadow: var(--gfc-shadow-sm);
+    position: relative;
+    overflow: hidden;
+}
+
+.page-home .gfc-page-hero::before {
+    content: "";
+    position: absolute;
+    inset: -40%;
+    background:
+        radial-gradient(circle at 20% 15%, rgba(232, 181, 50, 0.10), transparent 40%),
+        radial-gradient(circle at 80% 0%, rgba(15, 23, 42, 0.06), transparent 45%);
+    pointer-events: none;
+}
+
+/* Kicker tipo consultoría */
+.page-home .gfc-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--gfc-space-2);
+    padding: 10px 14px;
+    border-radius: var(--gfc-radius-full);
+    background: linear-gradient(135deg, var(--gfc-gold-50), var(--gfc-gold-100));
+    border: 1px solid rgba(232, 181, 50, 0.25);
+    color: var(--gfc-ink-800);
+    font-size: 0.82rem;
+    font-weight: 750;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    box-shadow: var(--gfc-shadow-xs);
+}
+
+.page-home .gfc-kicker i {
+    color: var(--gfc-gold-700);
+    font-size: 1rem;
+}
+
+.page-home .gfc-page-hero h1 {
+    margin-top: 8px;
+    margin-bottom: 6px;
+    /* si le pones class="gfc-reveal gfc-reveal-line" en el h1, se anima desde main.css */
+}
+
+.page-home .gfc-slogan {
+    margin-top: 0;
+    color: var(--gfc-ink-600);
+    font-weight: 650;
+    letter-spacing: .10em;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+}
+
+/* ---------- Carousel ---------- */
+.page-home .gfc-carousel-wrap {
+    margin-top: var(--gfc-space-8);
+}
+
+.page-home .gfc-carousel {
+    border-radius: var(--gfc-radius-xl);
+    overflow: hidden;
+    border: 1px solid rgba(232, 181, 50, 0.14);
+    box-shadow: var(--gfc-shadow-lg);
+    background: #fff;
+}
+
+.page-home .gfc-carousel-slide {
+    min-height: 360px;
+    padding: clamp(22px, 3vw, 44px);
+    display: flex;
+    align-items: flex-end;
+    position: relative;
+
+    /* sin imágenes: textura elegante */
+    background:
+        radial-gradient(circle at 15% 25%, rgba(232, 181, 50, 0.16), transparent 48%),
+        radial-gradient(circle at 80% 0%, rgba(232, 181, 50, 0.10), transparent 40%),
+        linear-gradient(135deg, rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.52));
+}
+
+.page-home .gfc-carousel-slide::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 18%, rgba(15, 23, 42, 0.58) 100%);
+    pointer-events: none;
+}
+
+.page-home .gfc-carousel-overlay {
+    position: relative;
+    z-index: 2;
+    max-width: 820px;
+    color: #fff;
+    animation: gfcFadeUp 900ms cubic-bezier(0.25, 1, 0.5, 1) both;
+}
+
+.page-home .gfc-carousel-overlay h2 {
+    font-family: var(--gfc-font-serif);
+    font-weight: 700;
+    letter-spacing: .01em;
+}
+
+.page-home .gfc-carousel-overlay p {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 1.05rem;
+    margin-bottom: 0;
+}
+
+/* ---------- Cards ---------- */
+.page-home .gfc-card {
+    border-radius: var(--gfc-radius-xl);
+}
+
+.page-home .gfc-card h2.h4 {
+    font-family: var(--gfc-font-serif);
+    font-weight: 700;
+}
+
+.page-home .gfc-card h3.h6 {
+    font-family: var(--gfc-font-sans);
+    font-weight: 800;
+    color: var(--gfc-ink-900);
+    margin-bottom: 8px;
+}
+
+.page-home .gfc-card p.text-muted {
+    color: var(--gfc-ink-600) !important;
+    font-size: 1.05rem;
+    line-height: 1.75;
+}
+
+/* Divider elegante */
+.page-home .gfc-divider {
+    margin: var(--gfc-space-8) 0;
+    background: linear-gradient(90deg, transparent, rgba(232, 181, 50, 0.25), transparent);
+}
+
+/* ---------- CTA Buttons ---------- */
+.page-home .btn {
+    border-radius: var(--gfc-radius);
+    padding: 0.9rem 1.35rem;
+}
+
+.page-home .btn-primary:hover {
+    box-shadow: var(--gfc-shadow-md), var(--gfc-shadow-gold);
+}
+
+.page-home .btn-outline-secondary {
+    border-color: var(--gfc-ink-300);
+}
+
+.page-home .btn-outline-secondary:hover {
+    border-color: var(--gfc-gold-600);
+    background: rgba(232, 181, 50, 0.06);
+    color: var(--gfc-gold-800);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 992px) {
+    .page-home .gfc-carousel-slide {
+        min-height: 320px;
+    }
+}
+
+@media (max-width: 576px) {
+    .page-home .gfc-page-hero {
+        padding: 22px;
+    }
+
+    .page-home .gfc-carousel-slide {
+        min-height: 300px;
+    }
+
+    .page-home .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}

@@ -1,0 +1,145 @@
+/* =========================================================
+   GFC — SERVICES Styles
+   Inspirado en consultoría moderna (tipo Catena):
+   - Header claro
+   - Grid de servicios con tarjetas limpias
+   - Ícono en bloque, texto fuerte, hover sutil
+   ========================================================= */
+
+.page-services {
+    background: var(--gfc-bg);
+}
+
+/* ---------- Header ---------- */
+.page-services header {
+    background: #fff;
+    border: 1px solid rgba(232, 181, 50, 0.14);
+    border-radius: var(--gfc-radius-xl);
+    padding: clamp(22px, 3vw, 40px);
+    box-shadow: var(--gfc-shadow-sm);
+    position: relative;
+    overflow: hidden;
+}
+
+.page-services header::before {
+    content: "";
+    position: absolute;
+    inset: -60%;
+    background: radial-gradient(circle at 15% 10%, rgba(232, 181, 50, 0.10), transparent 42%);
+    pointer-events: none;
+}
+
+.page-services .gfc-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border-radius: var(--gfc-radius-full);
+    background: linear-gradient(135deg, var(--gfc-gold-50), var(--gfc-gold-100));
+    border: 1px solid rgba(232, 181, 50, 0.22);
+    font-weight: 750;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    font-size: .82rem;
+}
+
+.page-services .gfc-kicker i {
+    color: var(--gfc-gold-700);
+}
+
+/* ---------- Service cards ---------- */
+.page-services .gfc-card {
+    border-radius: var(--gfc-radius-xl);
+    border: 1px solid rgba(15, 23, 42, 0.10);
+    box-shadow: var(--gfc-shadow-sm);
+    transition: transform var(--gfc-transition), box-shadow var(--gfc-transition), border-color var(--gfc-transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.page-services .gfc-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gfc-gold-300), var(--gfc-gold-500), var(--gfc-gold-300));
+    opacity: .85;
+}
+
+.page-services .gfc-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--gfc-shadow-lg);
+    border-color: rgba(232, 181, 50, 0.22);
+}
+
+/* Icon block */
+.page-services .gfc-icon {
+    width: 56px;
+    height: 56px;
+    min-width: 56px;
+    border-radius: var(--gfc-radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--gfc-gold-50), var(--gfc-gold-100));
+    border: 1px solid rgba(232, 181, 50, 0.18);
+    color: var(--gfc-gold-700);
+    transition: transform var(--gfc-transition), box-shadow var(--gfc-transition);
+}
+
+.page-services .gfc-card:hover .gfc-icon {
+    transform: scale(1.06);
+    box-shadow: var(--gfc-shadow-sm);
+}
+
+.page-services h2.h6 {
+    font-family: var(--gfc-font-sans);
+    font-weight: 800;
+    color: var(--gfc-ink-900);
+    margin-bottom: 10px;
+}
+
+.page-services p.text-muted {
+    color: var(--gfc-ink-600) !important;
+    font-size: 1.02rem;
+    line-height: 1.75;
+}
+
+/* ---------- CTA section (si existe) ---------- */
+.page-services .gfc-divider {
+    background: linear-gradient(90deg, transparent, rgba(232, 181, 50, 0.22), transparent);
+}
+
+.page-services .btn-primary {
+    padding: 0.95rem 1.6rem;
+    box-shadow: var(--gfc-shadow-sm);
+}
+
+.page-services .btn-primary:hover {
+    box-shadow: var(--gfc-shadow-md), var(--gfc-shadow-gold);
+}
+
+.page-services .btn-outline-secondary {
+    border-color: var(--gfc-ink-300);
+}
+
+.page-services .btn-outline-secondary:hover {
+    border-color: var(--gfc-gold-600);
+    background: rgba(232, 181, 50, 0.06);
+    color: var(--gfc-gold-800);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 576px) {
+    .page-services header {
+        padding: 18px;
+    }
+
+    .page-services .gfc-icon {
+        width: 50px;
+        height: 50px;
+        min-width: 50px;
+    }
+}
